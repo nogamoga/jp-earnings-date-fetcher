@@ -1,9 +1,9 @@
 {
   "source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html",
-  "fetched_at": "2026-12-17T20:14:55Z",
-  "event_count": 6896,
-  "incoming_count": 566,
-  "dropped_undated": 14,
+  "fetched_at": "2026-12-18T20:17:02Z",
+  "event_count": 6915,
+  "incoming_count": 584,
+  "dropped_undated": 11,
   "dropped_unmapped_fq": 17,
   "xlsx": [
     {
@@ -11,8 +11,8 @@
       "label": "2026年10月に四半期末又は期末を迎えた会社（2026年12月3日時点） Companies whose end of quarters or fiscal years in October 2026 (as of 2026/12/3)"
     },
     {
-      "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
-      "label": "2026年11月に四半期末又は期末を迎えた会社（2026年12月3日時点） Companies whose end of quarters or fiscal years in November 2026 (as of 2026/12/3)"
+      "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+      "label": "2026年11月に四半期末又は期末を迎えた会社（2026年12月17日時点） Companies whose end of quarters or fiscal years in November 2026 (as of 2026/12/17)"
     }
   ]
 }
